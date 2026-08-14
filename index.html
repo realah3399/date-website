@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#302b63">
+    <title>❤️ Date?</title>
+    <link rel="icon" href="heart.gif" type="image/gif">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="container">
+    <main class="card">
+
+        <section id="screen-question" aria-live="polite">
+            <div class="heart">❤️</div>
+
+            <h1 id="question">با من میای دیت؟ 🥹</h1>
+
+            <div class="buttons">
+                <button id="yesBtn" class="yes" type="button">آره ❤️</button>
+                <button id="noBtn" class="no" type="button">نه 🙄</button>
+            </div>
+        </section>
+
+        <section id="screen-date" hidden aria-live="polite">
+            <h1>❤️ عالیه</h1>
+
+            <form id="dateForm" class="form-stack" novalidate>
+                <div class="field">
+                    <label for="dateInput">تاریخ</label>
+                    <input id="dateInput" name="date" type="date" required>
+                </div>
+
+                <div class="field">
+                    <label for="timeInput">ساعت</label>
+                    <input id="timeInput" name="time" type="time" required>
+                </div>
+
+                <button id="submitBtn" class="yes submit-btn" type="submit">
+                    ثبت ❤️
+                </button>
+            </form>
+
+            <p id="status" class="status"></p>
+            <p class="helper">
+                در این سایت فقط تاریخ و ساعت انتخابی برای ارسال اعلان استفاده می‌شود.
+            </p>
+        </section>
+
+        <section id="screen-success" hidden aria-live="polite">
+            <div class="heart">❤️</div>
+
+            <h1 class="success-title">مرسی که قبول کردی 🥹</h1>
+
+            <div class="details">
+                <div>📅 <strong id="successDate"></strong></div>
+                <div>🕒 <strong id="successTime"></strong></div>
+            </div>
+
+            <p class="helper">منتظر دیدنت هستم ❤️</p>
+
+            <button id="backBtn" class="back-btn" type="button">تغییر تاریخ و ساعت</button>
+        </section>
+
+    </main>
+</div>
+
+<script src="assets/script.js" defer></script>
+</body>
+</html>

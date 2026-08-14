@@ -1,0 +1,10 @@
+{
+  "name": "Date?",
+  "short_name": "Date?",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#24243e",
+  "theme_color": "#302b63",
+  "lang": "fa",
+  "dir": "rtl"
+}
